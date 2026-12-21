@@ -1,8 +1,10 @@
 # Synapsin concentration and vesicle-size polydispersity
 
-**Current reviewer files.** See the [revised source data and reproduction instructions](reviewer_data/README.md) for the time-step, connectivity, and SUM-PAINT analyses.
+**Reviewer data and code.** The [reproduction guide](reviewer_data/README.md) links the 10, 30 and 60 µM series, endpoint repeats, graph controls and SUM-PAINT measurements. It maps the two downloads to the current figures.
 
-This repository contains the frozen simulation inputs, article-specific
+## Original two-concentration design
+
+The original release contains the frozen simulation inputs, article-specific
 trajectories, source code, numerical audit tables, and reproducible analysis
 for a 2 × 2 study of synapsin concentration (10/60 µM) and synaptic-vesicle
 core-radius dispersion (0/2.5 nm). There are three independent, shared seed
